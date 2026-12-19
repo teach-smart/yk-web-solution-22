@@ -15,7 +15,7 @@ export const projects = [
 export const why = [
  ['Performance first','Pages that load fast and score well on Core Web Vitals.'],
  ['Search-ready','Clean markup, metadata and structure so customers can find you.'],
- ['Built to scale','Modern React and Supabase foundations that grow with your business.'],
+ ['Built to scale','Maintainable code that can grow with your business.'],
  ['Clear communication','Fixed scope, regular updates and one person who answers your questions.']]
 export const plans = [
  ['Starter','$299','Up to 5 pages',['Responsive design','Contact form','Basic SEO','1 round of revisions']],

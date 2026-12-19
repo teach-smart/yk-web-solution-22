@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>YK WEB SOLUTIONS | Websites, E-commerce & Custom Web Apps</title>
 <meta name="description" content="YK WEB SOLUTIONS builds business websites, school management systems, e-commerce stores, booking systems and custom web applications. Your Ideas. Our Digital Solutions." />
-<meta name="theme-color" content="#0b0d0c" />
+<meta name="theme-color" content="#101511" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="canonical" href="__SITE_URL__/" />
 <meta property="og:type" content="website" />
@@ -18,5 +18,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
 </head>
-<body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+<body>
+<form name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="enquiry" />
+  <input name="bot-field" />
+  <input name="name" />
+  <input type="email" name="email" />
+  <input name="package" />
+  <textarea name="message"></textarea>
+</form>
+<div id="root"></div>
+<script type="module" src="/main.jsx"></script>
+</body>
 </html>

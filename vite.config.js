@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 // SITE_URL is used for canonical/social tags, robots.txt and sitemap.xml (generated at build time).
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
-  const site = (env.VITE_SITE_URL || 'https://yk-web-solutions.pages.dev').replace(/\/+$/, '')
+  const site = (env.VITE_SITE_URL || process.env.URL || 'https://yk-web-solution22.netlify.app').replace(/\/+$/, '')
   return {
     plugins: [react(), {
       name: 'site-url',
@@ -14,6 +14,5 @@ export default defineConfig(({ mode }) => {
         this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${site}/</loc></url></urlset>\n` })
       },
     }],
-    build: { chunkSizeWarningLimit: 1100, rollupOptions: { output: { manualChunks: { three: ['three', '@react-three/fiber', '@react-three/drei'] } } } },
   }
 })

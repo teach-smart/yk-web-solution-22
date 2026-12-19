@@ -6,3 +6,6 @@ dist
 .wrangler
 .DS_Store
 *.log
+
+/.netlify/*
+!/.netlify/features/
